@@ -1,0 +1,40 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Go coverage / profiling
+*.out
+*.prof
+go.work
+go.work.sum
+
+# Generated files
+coverage.out
+build.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Backup files from refactoring
+*.bak
+
+# Demo output files (generated at runtime)
+sales_orders_data.csv
+sales_orders_template.pdf
+sales_orders_watermarked.pdf
+
+# Keep testdata/ tracked — it has the demo input/output
+!testdata/
